@@ -1,1 +1,6 @@
 [Cloudformation Templates](https://github.com/danguerra8282/layout/tree/master/Cloudformation%20Templates)
+[Azure Templates](https://github.com/danguerra8282/layout/tree/master/Azure%20Resource%20Manager%20Templates)
+[AWS Architecture](https://github.com/danguerra8282/layout/tree/master/AWS%20Architecture)
+[Azure Architecture](https://github.com/danguerra8282/layout/tree/master/Azure%20Architecture)
+[Back Log Priority](https://github.com/danguerra8282/layout/tree/master/Backlog%20Priority%20List)
+[Lambda Templates](https://github.com/danguerra8282/layout/tree/master/Lambda%20Templates)
